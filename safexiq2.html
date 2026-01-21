@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAFExIQ | Smart Helmet Safety System</title>
+  <style>
+    :root {
+      --primary: #0b5ed7;
+      --dark: #0f172a;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --accent: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0b5ed7, #084298);
+      color: white;
+      padding: 80px 20px 100px;
+    }
+    .nav {
+      max-width: 1100px;
+      margin: 0 auto 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav h2 { margin: 0; font-weight: 700; }
+    .nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero h1 { font-size: 48px; margin-bottom: 20px; }
+    .hero p { font-size: 18px; color: #e5e7eb; }
+    .buttons a {
+      display: inline-block;
+      margin-right: 15px;
+      margin-top: 20px;
+      padding: 12px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .btn-primary { background: white; color: var(--primary); }
+    .btn-outline { border: 2px solid white; color: white; }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    h2 { font-size: 32px; margin-bottom: 20px; }
+    .subtitle { color: var(--muted); max-width: 700px; margin-bottom: 40px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 28px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+    .card h3 { margin-top: 0; color: var(--primary); }
+
+    .steps {
+      counter-reset: step;
+    }
+    .step {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 30px;
+      position: relative;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      top: -15px;
+      left: -15px;
+      background: var(--primary);
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .tag {
+      background: #e2e8f0;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .cta-section {
+      background: linear-gradient(135deg, #0b5ed7, #084298);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      border-radius: 20px;
+      margin: 80px 20px;
+    }
+    .cta-section a {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 30px;
+      background: white;
+      color: var(--primary);
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    footer {
+      background: #020617;
+      color: #cbd5f5;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    footer a { color: #93c5fd; text-decoration: none; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 36px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <h2>SAFExIQ</h2>
+    <div>
+      <a href="#features">Features</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#tech">Technology</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Smart Helmet for Accident & Alcohol Detection</h1>
+      <p>
+        SafeRide is an intelligent helmet system that prevents drunk driving, detects accidents automatically, and sends real-time emergency alerts with GPS location to save lives.
+      </p>
+      <div class="buttons">
+        <a href="#contact" class="btn-primary">Request Demo</a>
+        <a href="#features" class="btn-outline">View Features</a>
+      </div>
+    </div>
+    <div>
+      <img src="https://via.placeholder.com/500x350?text=Smart+Helmet+System" style="width:100%; border-radius:12px;" />
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About the Project</h2>
+  <p class="subtitle">
+    This Smart Helmet system is designed as a safety solution for two-wheeler riders. It integrates multiple sensors, communication modules, and control logic to prevent accidents and provide rapid emergency response.
+  </p>
+  <div class="grid">
+    <div class="card">
+      <h3>Problem Statement</h3>
+      <p>
+        Road accidents due to drunk driving and delayed medical assistance are major causes of fatalities. Conventional helmets offer only passive protection without intelligence or connectivity.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Proposed Solution</h3>
+      <p>
+        SafeRide actively monitors alcohol consumption, helmet usage, and crash events, and automatically communicates with emergency contacts using GSM and GPS technologies.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Target Users</h3>
+      <p>
+        Two-wheeler riders, delivery personnel, fleet operators, and traffic safety organizations seeking to reduce accident-related fatalities.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Core Features</h2>
+  <p class="subtitle">A complete safety ecosystem integrated into a single intelligent helmet.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Alcohol Detection</h3>
+      <p>MQ-3 sensor analyzes the rider’s breath. If alcohol is detected, the ignition system is disabled automatically.</p>
+    </div>
+    <div class="card">
+      <h3>Helmet Wearing Detection</h3>
+      <p>Limit switch ensures that the helmet is worn properly before allowing the vehicle to start.</p>
+    </div>
+    <div class="card">
+      <h3>Accident Detection</h3>
+      <p>Vibration sensor (SW-420) detects abnormal shocks indicating a crash event.</p>
+    </div>
+    <div class="card">
+      <h3>Automatic Emergency Alert</h3>
+      <p>GSM module sends SMS alerts instantly to registered emergency contacts.</p>
+    </div>
+    <div class="card">
+      <h3>GPS Location Tracking</h3>
+      <p>NEO-6M GPS provides precise latitude and longitude of the accident location.</p>
+    </div>
+    <div class="card">
+      <h3>Motor & Relay Control</h3>
+      <p>Controls engine ignition and helmet locking mechanism based on sensor inputs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="architecture">
+  <h2>System Architecture</h2>
+  <p class="subtitle">Functional flow of the Smart Helmet safety system.</p>
+  <div class="grid steps">
+    <div class="step">
+      <h3>Helmet Detection</h3>
+      <p>The system first checks whether the helmet is properly worn using limit switches.</p>
+    </div>
+    <div class="step">
+      <h3>Alcohol Verification</h3>
+      <p>The MQ-3 sensor verifies alcohol presence before enabling ignition.</p>
+    </div>
+    <div class="step">
+      <h3>Ignition Control</h3>
+      <p>Relay module controls the motor/engine based on sensor validation.</p>
+    </div>
+    <div class="step">
+      <h3>Accident Monitoring</h3>
+      <p>Vibration sensor continuously monitors for crash conditions.</p>
+    </div>
+    <div class="step">
+      <h3>Emergency Communication</h3>
+      <p>On accident detection, GSM sends alerts with GPS coordinates.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tech">
+  <h2>Technology Stack</h2>
+  <p class="subtitle">Hardware and software components used in the system.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Microcontroller</h3>
+      <p>Arduino UNO / Nano used as the main control unit.</p>
+    </div>
+    <div class="card">
+      <h3>Sensors</h3>
+      <p>MQ-3 Alcohol Sensor, SW-420 Vibration Sensor, Limit Switches.</p>
+    </div>
+    <div class="card">
+      <h3>Communication</h3>
+      <p>GSM Module (SIM800/900), GPS Module (NEO-6M).</p>
+    </div>
+    <div class="card">
+      <h3>Programming</h3>
+      <p>Embedded C/C++ using Arduino IDE.</p>
+    </div>
+  </div>
+
+  <div class="tech" style="margin-top:30px;">
+    <span class="tag">Arduino</span>
+    <span class="tag">Embedded Systems</span>
+    <span class="tag">IoT</span>
+    <span class="tag">GSM</span>
+    <span class="tag">GPS</span>
+    <span class="tag">Safety Systems</span>
+  </div>
+</section>
+
+<div class="cta-section" id="contact">
+  <h2>Interested in This Project?</h2>
+  <p>
+    Ideal for college projects, research work, and startup prototypes in road safety and IoT domains.
+  </p>
+  <p>
+    <strong>Email:</strong> SAFExIQ.project@gmail.com<br />
+    <strong>Phone:</strong> +91-9845050574
+  </p>
+  <a href="mailto:SAFExIQ.project@gmail.com">Contact the Team</a>
+</div>
+
+<footer>
+  <p>© 2026 SafeRide – Smart Helmet Safety System</p>
+  <p>Department of Electrical & Electronics Engineering</p>
+  <p>
+    <a href="#">Instagram</a> | <a href="#">LinkedIn</a> | <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>
